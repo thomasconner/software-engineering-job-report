@@ -1,0 +1,147 @@
+{
+  "as_of": "2026-12-09",
+  "fetched_at": "2026-12-02T14:26:44Z",
+  "month": "2026-12",
+  "values": {
+    "ces_computer_systems_design.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10",
+          "value": 2379.7
+        },
+        "3m": {
+          "ref_period": "2026-07",
+          "value": 2362.0
+        },
+        "5y": {
+          "ref_period": "2021-10",
+          "value": 2361.2
+        }
+      },
+      "ref_period": "2026-10",
+      "source_url": "https://data.bls.gov/timeseries/CES6054150001",
+      "value": 2354.1,
+      "vintage_date": "2026-12-02"
+    },
+    "jolts_hires_information.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10",
+          "value": 75.0
+        },
+        "3m": {
+          "ref_period": "2026-07",
+          "value": 68.0
+        },
+        "5y": {
+          "ref_period": "2021-10",
+          "value": 154.0
+        }
+      },
+      "ref_period": "2026-10",
+      "source_url": "https://data.bls.gov/timeseries/JTU510000000000000HIL",
+      "value": 111.0,
+      "vintage_date": "2026-12-02"
+    },
+    "jolts_hires_professional.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10",
+          "value": 1036.0
+        },
+        "3m": {
+          "ref_period": "2026-07",
+          "value": 955.0
+        },
+        "5y": {
+          "ref_period": "2021-10",
+          "value": 1479.0
+        }
+      },
+      "ref_period": "2026-10",
+      "source_url": "https://data.bls.gov/timeseries/JTU540099000000000HIL",
+      "value": 1054.0,
+      "vintage_date": "2026-12-02"
+    },
+    "jolts_layoffs_information.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10",
+          "value": 33.0
+        },
+        "3m": {
+          "ref_period": "2026-07",
+          "value": 34.0
+        },
+        "5y": {
+          "ref_period": "2021-10",
+          "value": 30.0
+        }
+      },
+      "ref_period": "2026-10",
+      "source_url": "https://data.bls.gov/timeseries/JTU510000000000000LDL",
+      "value": 62.0,
+      "vintage_date": "2026-12-02"
+    },
+    "jolts_layoffs_professional.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10",
+          "value": 435.0
+        },
+        "3m": {
+          "ref_period": "2026-07",
+          "value": 409.0
+        },
+        "5y": {
+          "ref_period": "2021-10",
+          "value": 288.0
+        }
+      },
+      "ref_period": "2026-10",
+      "source_url": "https://data.bls.gov/timeseries/JTU540099000000000LDL",
+      "value": 333.0,
+      "vintage_date": "2026-12-02"
+    },
+    "jolts_openings_information.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10",
+          "value": 118.0
+        },
+        "3m": {
+          "ref_period": "2026-07",
+          "value": 87.0
+        },
+        "5y": {
+          "ref_period": "2021-10",
+          "value": 211.0
+        }
+      },
+      "ref_period": "2026-10",
+      "source_url": "https://data.bls.gov/timeseries/JTU510000000000000JOL",
+      "value": 84.0,
+      "vintage_date": "2026-12-02"
+    },
+    "jolts_openings_professional.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10",
+          "value": 1441.0
+        },
+        "3m": {
+          "ref_period": "2026-07",
+          "value": 1392.0
+        },
+        "5y": {
+          "ref_period": "2021-10",
+          "value": 2317.0
+        }
+      },
+      "ref_period": "2026-10",
+      "source_url": "https://data.bls.gov/timeseries/JTU540099000000000JOL",
+      "value": 1681.0,
+      "vintage_date": "2026-12-02"
+    }
+  }
+}

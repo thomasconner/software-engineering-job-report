@@ -1,0 +1,107 @@
+{
+  "as_of": "2026-12-09",
+  "fetched_at": "2026-12-02T14:26:39Z",
+  "month": "2026-12",
+  "values": {
+    "indeed_software_pay_transparency.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10",
+          "value": 0.4196
+        },
+        "3m": {
+          "ref_period": "2026-07",
+          "value": 0.4843
+        },
+        "5y": {
+          "ref_period": "2021-10",
+          "value": 0.089
+        }
+      },
+      "ref_period": "2026-10",
+      "source_url": "https://raw.githubusercontent.com/hiring-lab/pay-transparency/d6520d4d89e5297fd0106575df0fb47d18934cd5/pay-transparency-sector.csv",
+      "value": 0.5127,
+      "vintage_date": "2026-11-17"
+    },
+    "indeed_software_postings.GB": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-11-13",
+          "value": 59.98
+        },
+        "3m": {
+          "ref_period": "2026-08-13",
+          "value": 59.31
+        },
+        "5y": {
+          "ref_period": "2021-11-13",
+          "value": 155.15
+        }
+      },
+      "ref_period": "2026-11-13",
+      "source_url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/d876002488b4497a50c3cc0a2912da53acc023ae/GB/job_postings_by_sector_GB.csv",
+      "value": 60.59,
+      "vintage_date": "2026-11-17"
+    },
+    "indeed_software_postings.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-11-13",
+          "value": 66.22
+        },
+        "3m": {
+          "ref_period": "2026-08-13",
+          "value": 74.22
+        },
+        "5y": {
+          "ref_period": "2021-11-13",
+          "value": 200.93
+        }
+      },
+      "ref_period": "2026-11-13",
+      "source_url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/d876002488b4497a50c3cc0a2912da53acc023ae/US/job_postings_by_sector_US.csv",
+      "value": 81.71,
+      "vintage_date": "2026-11-17"
+    },
+    "indeed_software_remote_share.GB": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10-31",
+          "value": 0.4978
+        },
+        "3m": {
+          "ref_period": "2026-07-31",
+          "value": 0.4617
+        },
+        "5y": {
+          "ref_period": "2021-10-31",
+          "value": 0.4011
+        }
+      },
+      "ref_period": "2026-10-31",
+      "source_url": "https://raw.githubusercontent.com/hiring-lab/remote-tracker/bbb8eed99813a219b77bea25cd31785f9323c50e/remote_postings_sector.csv",
+      "value": 0.4367,
+      "vintage_date": "2026-11-17"
+    },
+    "indeed_software_remote_share.US": {
+      "compare": {
+        "1y": {
+          "ref_period": "2025-10-31",
+          "value": 0.3372
+        },
+        "3m": {
+          "ref_period": "2026-07-31",
+          "value": 0.3193
+        },
+        "5y": {
+          "ref_period": "2021-10-31",
+          "value": 0.3804
+        }
+      },
+      "ref_period": "2026-10-31",
+      "source_url": "https://raw.githubusercontent.com/hiring-lab/remote-tracker/bbb8eed99813a219b77bea25cd31785f9323c50e/remote_postings_sector.csv",
+      "value": 0.2991,
+      "vintage_date": "2026-11-17"
+    }
+  }
+}
