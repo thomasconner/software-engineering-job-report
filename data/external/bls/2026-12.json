@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-09",
-  "fetched_at": "2026-12-05T23:01:33Z",
+  "fetched_at": "2026-12-06T23:09:52Z",
   "month": "2026-12",
   "values": {
     "ces_computer_systems_design.US": {
@@ -21,7 +21,7 @@
       "ref_period": "2026-11",
       "source_url": "https://data.bls.gov/timeseries/CES6054150001",
       "value": 2351.1,
-      "vintage_date": "2026-12-05"
+      "vintage_date": "2026-12-06"
     },
     "jolts_hires_information.US": {
       "compare": {
@@ -41,7 +41,7 @@
       "ref_period": "2026-10",
       "source_url": "https://data.bls.gov/timeseries/JTU510000000000000HIL",
       "value": 111.0,
-      "vintage_date": "2026-12-05"
+      "vintage_date": "2026-12-06"
     },
     "jolts_hires_professional.US": {
       "compare": {
@@ -61,7 +61,7 @@
       "ref_period": "2026-10",
       "source_url": "https://data.bls.gov/timeseries/JTU540099000000000HIL",
       "value": 1054.0,
-      "vintage_date": "2026-12-05"
+      "vintage_date": "2026-12-06"
     },
     "jolts_layoffs_information.US": {
       "compare": {
@@ -81,7 +81,7 @@
       "ref_period": "2026-10",
       "source_url": "https://data.bls.gov/timeseries/JTU510000000000000LDL",
       "value": 62.0,
-      "vintage_date": "2026-12-05"
+      "vintage_date": "2026-12-06"
     },
     "jolts_layoffs_professional.US": {
       "compare": {
@@ -101,7 +101,7 @@
       "ref_period": "2026-10",
       "source_url": "https://data.bls.gov/timeseries/JTU540099000000000LDL",
       "value": 333.0,
-      "vintage_date": "2026-12-05"
+      "vintage_date": "2026-12-06"
     },
     "jolts_openings_information.US": {
       "compare": {
@@ -121,7 +121,7 @@
       "ref_period": "2026-10",
       "source_url": "https://data.bls.gov/timeseries/JTU510000000000000JOL",
       "value": 84.0,
-      "vintage_date": "2026-12-05"
+      "vintage_date": "2026-12-06"
     },
     "jolts_openings_professional.US": {
       "compare": {
@@ -141,7 +141,7 @@
       "ref_period": "2026-10",
       "source_url": "https://data.bls.gov/timeseries/JTU540099000000000JOL",
       "value": 1681.0,
-      "vintage_date": "2026-12-05"
+      "vintage_date": "2026-12-06"
     }
   }
 }
